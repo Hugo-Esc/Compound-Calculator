@@ -1,0 +1,48 @@
+<CompoundInterestCalculator>:
+    BoxLayout:
+        orientation: 'vertical'
+        padding: 20
+        spacing: 10
+
+        Label:
+            text: 'principle amount'
+        TextInput:
+            id: principle_input
+            input_type: 'number'
+
+        Label:
+            text: 'annual interest rate'
+        TextInput:
+            id: rate_input
+            input_type: 'number'
+
+        Label:
+            text: 'time in years'
+        TextInput:
+            id: time_input
+            input_type: 'number'
+
+        Label:
+            text: 'compound frequency'
+        TextInput:
+            id: compound_frequency_input
+            input_type: 'number'
+
+        Button:
+            text: 'calculate'
+            on_press: root.calculate_interest()
+
+        Label:
+            id: amount_label
+            text: 'future amount'
+
+        Label:
+            id: interest_label
+            text: 'interest earned'         
+
+
+
+
+
+
+
